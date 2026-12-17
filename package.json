@@ -1,0 +1,19 @@
+{
+    "name": "observing-observers-demo",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "under-hood": "node under-hood.js",
+        "polling": "node polling.js",
+        "observer": "node observer.js",
+        "rxjs": "node rxjs.js",
+        "shared": "node shared-polling.js",
+        "stateful": "node stateful.js",
+        "compare": "node compare.js",
+        "test": "node --test"
+    },
+    "dependencies": {
+        "rxjs": "7.8.2"
+    }
+}
